@@ -1,0 +1,77 @@
+/* General Body Style */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    padding-top: 80px;
+  }
+  
+  /* Table of Contents (TOC) Styling */
+  .toc {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 10px;
+  }
+  
+  /* Section Titles */
+  h1, h2, h3 {
+    color: #c66666;
+    font-weight: bold;
+  }
+  h1{
+    font-size: 1.5rem;
+  }
+  h2{
+    font-size: 1.35rem;
+  }
+  h3{
+    font-size: 1.25rem;
+  }
+  /* Code Block Styling */
+  pre {
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    padding: 10px;
+  }
+  
+  /* Hyperlinks */
+  a {
+    color: #3da490;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Highlighting Tables */
+  table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+  
+  table th, table td {
+    border: 1px solid #dee2e6;
+    padding: 8px;
+    text-align: left;
+  }
+  
+  table th {
+    background-color: #f1f3f5;
+    font-weight: bold;
+  }
+/* Cambiar el color de fondo del header */
+nav.navbar {
+  background-color: #000000; /* Cambia este color al que prefieras */
+  color: white;             /* Color del texto dentro del header */
+}
+
+strong > code{
+  background-color:#e1daff !important;
+  color:#3da490;
+}
+code{
+  color:#3da490;
+}
